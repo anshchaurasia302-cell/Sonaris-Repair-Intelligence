@@ -1,0 +1,6 @@
+{
+  "name": "SONARIS AI Mechanic",
+  "description": "An AI-powered repair intelligence platform that helps ordinary people understand problems with their devices before spending money on repairs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
